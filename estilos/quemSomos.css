@@ -1,0 +1,161 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a {
+  transition: 0.3s;
+}
+
+a:hover {
+  scale: 1.2;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+label {
+  display: block;
+}
+
+body {
+  padding: 0px 20px;
+}
+
+header {
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.lista-header {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.lupa {
+  background: #c2c2c2;
+  border-radius: 25px;
+  padding: 5px;
+}
+
+.lupa img {
+  max-width: 10px;
+}
+
+.lupa input {
+  border: none;
+  background: #c2c2c2;
+  width: 34ch;
+}
+
+.item-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.item-header img {
+  max-width: 40px;
+}
+
+.item-header a {
+  color: #3a7d44;
+}
+
+.nameLogo {
+  font-size: 24px;
+  color: #3a7d44;
+  font-weight: 600;
+}
+
+.indicador-page {
+  color: #fff;
+  padding: 0px 60px;
+  background: #3a7d44;
+  font-size: 32px;
+  border-radius: 20px;
+}
+
+@media (max-width: 850px) {
+  header {
+    justify-content: center;
+    gap: 10px;
+  }
+  .lista-header {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .lupa input {
+    width: 28ch;
+  }
+  footer {
+    margin-top: 10px;
+  }
+}
+
+main {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+  background: #3a7d44;
+  color: #fff;
+  padding: 20px;
+  margin-top: 100px;
+}
+
+main p {
+  font-size: 22px;
+}
+
+@media (max-width: 550px) {
+  main p {
+    font-size: 18px;
+  }
+}
+
+footer {
+  display: grid;
+  max-width: 1600px;
+  margin: 0 auto;
+  text-align: center;
+  background: #f4a261;
+  border-radius: 20px;
+  padding: 20px;
+  color: #fff;
+  justify-items: center;
+  margin-top: 150px;
+}
+
+footer h1 {
+  margin-bottom: 10px;
+}
+
+.text-footer {
+  margin-bottom: 50px;
+}
+
+.btn-aproveite {
+  padding: 10px 20px;
+  border-radius: 5px;
+  background: #3a7d44;
+  font-size: 20px;
+}
